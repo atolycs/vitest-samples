@@ -1,0 +1,17 @@
+{
+  "name": "vitest-samples",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "biome:format": "biome check -fix .",
+    "test": "vitest"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@atolycs/biome-config": "^0.2.5",
+    "vitest": "^3.2.4"
+  }
+}
